@@ -50,23 +50,6 @@ const deniz = {
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/h-signal-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/h-signal-light.svg">
-  <img alt="~/signal" src="./assets/h-signal-dark.svg" width="100%">
-</picture>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=denizcanmaya&bg_color=0F100E&color=ECEBE5&line=FF653F&point=FF653F&area=true&area_color=FF653F&title_color=FF653F&hide_border=true&radius=12" alt="contribution graph" width="100%">
-
-<img src="https://github-readme-stats.vercel.app/api?username=denizcanmaya&show_icons=true&include_all_commits=true&bg_color=0F100E&title_color=FF653F&text_color=ECEBE5&icon_color=FF653F&hide_border=true&border_radius=12" alt="GitHub stats" height="170">
-<img src="https://streak-stats.demolab.com?user=denizcanmaya&background=0F100E&ring=FF653F&fire=FF653F&currStreakNum=ECEBE5&sideNums=ECEBE5&currStreakLabel=FF653F&sideLabels=8A8980&dates=8A8980&stroke=2A2B27&hide_border=true&border_radius=12" alt="streak" height="170">
-
-</div>
-
-<br>
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
   <img alt="Quant Dijital" src="./assets/footer-dark.svg" width="100%">
