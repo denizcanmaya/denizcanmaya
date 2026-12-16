@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="1200" height="210" role="img" aria-label="web, mobile, commerce, data">
+<title>web · mobile · commerce · data</title>
+<style>text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;}.live{animation:live 1.6s ease-in-out infinite}@keyframes live{0%,100%{opacity:1}50%{opacity:.25}}</style>
+<rect x="0.5" y=".5" width="287.0" height="209" rx="14" fill="#F4F3EE" stroke="#E0DFD8"/>
+<text x="24.0" y="46" textLength="21.6" lengthAdjust="spacingAndGlyphs" fill="#EE4D27" font-size="18" >01</text>
+<rect x="252.0" y="32" width="10" height="10" fill="#EE4D27" class="live"/>
+<text x="24.0" y="112" textLength="72" lengthAdjust="spacingAndGlyphs" fill="#121310" font-size="30" font-weight="700">/web</text>
+<text x="24.0" y="150" textLength="172.79999999999998" lengthAdjust="spacingAndGlyphs" fill="#6B6A63" font-size="16" >hızlı, ölçülebilir</text>
+<text x="24.0" y="176" textLength="115.19999999999999" lengthAdjust="spacingAndGlyphs" fill="#6B6A63" font-size="16" >web siteleri</text>
+<rect x="304.5" y=".5" width="287.0" height="209" rx="14" fill="#F4F3EE" stroke="#E0DFD8"/>
+<text x="328.0" y="46" textLength="21.6" lengthAdjust="spacingAndGlyphs" fill="#EE4D27" font-size="18" >02</text>
+<rect x="556.0" y="32" width="10" height="10" fill="#EE4D27" opacity=".35"/>
+<text x="328.0" y="112" textLength="126" lengthAdjust="spacingAndGlyphs" fill="#121310" font-size="30" font-weight="700">/mobile</text>
+<text x="328.0" y="150" textLength="124.8" lengthAdjust="spacingAndGlyphs" fill="#6B6A63" font-size="16" >iOS &amp; Android</text>
+<text x="328.0" y="176" textLength="105.6" lengthAdjust="spacingAndGlyphs" fill="#6B6A63" font-size="16" >uygulamalar</text>
+<rect x="608.5" y=".5" width="287.0" height="209" rx="14" fill="#F4F3EE" stroke="#E0DFD8"/>
+<text x="632.0" y="46" textLength="21.6" lengthAdjust="spacingAndGlyphs" fill="#EE4D27" font-size="18" >03</text>
+<rect x="860.0" y="32" width="10" height="10" fill="#EE4D27" opacity=".35"/>
+<text x="632.0" y="112" textLength="162" lengthAdjust="spacingAndGlyphs" fill="#121310" font-size="30" font-weight="700">/commerce</text>
+<text x="632.0" y="150" textLength="86.39999999999999" lengthAdjust="spacingAndGlyphs" fill="#6B6A63" font-size="16" >e-ticaret</text>
+<text x="632.0" y="176" textLength="105.6" lengthAdjust="spacingAndGlyphs" fill="#6B6A63" font-size="16" >altyapıları</text>
+<rect x="912.5" y=".5" width="287.0" height="209" rx="14" fill="#F4F3EE" stroke="#E0DFD8"/>
+<text x="936.0" y="46" textLength="21.6" lengthAdjust="spacingAndGlyphs" fill="#EE4D27" font-size="18" >04</text>
+<rect x="1164.0" y="32" width="10" height="10" fill="#EE4D27" opacity=".35"/>
+<text x="936.0" y="112" textLength="90" lengthAdjust="spacingAndGlyphs" fill="#121310" font-size="30" font-weight="700">/data</text>
+<text x="936.0" y="150" textLength="144.0" lengthAdjust="spacingAndGlyphs" fill="#6B6A63" font-size="16" >veri, otomasyon</text>
+<text x="936.0" y="176" textLength="115.19999999999999" lengthAdjust="spacingAndGlyphs" fill="#6B6A63" font-size="16" >&amp; yapay zekâ</text>
+</svg>

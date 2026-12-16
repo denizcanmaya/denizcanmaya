@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460" role="img" aria-label="Deniz Canmaya — Quant Dijital">
+<title>Deniz Canmaya — Quant Dijital</title>
+<defs>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><rect x="11" y="11" width="2" height="2" fill="#121310" opacity=".09"/></pattern>
+<linearGradient id="scan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EE4D27" stop-opacity="0"/><stop offset=".5" stop-color="#EE4D27" stop-opacity=".10"/><stop offset="1" stop-color="#EE4D27" stop-opacity="0"/></linearGradient>
+<linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EE4D27" stop-opacity=".28"/><stop offset="1" stop-color="#EE4D27" stop-opacity="0"/></linearGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+<clipPath id="frame"><rect width="1200" height="460" rx="18"/></clipPath>
+</defs>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;}
+.scan{animation:scan 7s linear infinite}
+@keyframes scan{from{transform:translateY(-140px)}to{transform:translateY(500px)}}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.15}50%{opacity:.75}}
+.blink{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.slashin{animation:slashin .9s cubic-bezier(.2,.8,.2,1) .15s both}
+@keyframes slashin{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+.wordin{animation:wordin .9s ease-out both}
+@keyframes wordin{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
+.dash{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 2.6s cubic-bezier(.6,0,.2,1) 1.2s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.fade{animation:fade .8s ease-out 3.6s both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.live{animation:live 1.6s ease-in-out infinite}
+@keyframes live{0%,100%{opacity:1}50%{opacity:.25}}
+</style>
+<g clip-path="url(#frame)">
+<rect width="1200" height="460" fill="#F4F3EE"/>
+<rect width="1200" height="460" fill="url(#dots)"/>
+<rect class="scan" x="0" y="0" width="1200" height="140" fill="url(#scan)"/>
+</g>
+<rect x=".5" y=".5" width="1199" height="459" rx="18" fill="none" stroke="#E0DFD8"/>
+
+<rect x="32" y="28" width="10" height="10" fill="#EE4D27" opacity="1"/>
+<rect x="52" y="28" width="10" height="10" fill="#6B6A63" opacity="0.45"/>
+<rect x="72" y="28" width="10" height="10" fill="#6B6A63" opacity="0.25"/>
+<text x="104" y="38" textLength="176.4" lengthAdjust="spacingAndGlyphs" fill="#6B6A63" font-size="14" >~/quant-dijital — zsh</text>
+<text x="1016.8" y="38" textLength="159.6" lengthAdjust="spacingAndGlyphs" fill="#6B6A63" font-size="14" >denizcanmaya@github</text>
+<line x1="0" y1="62" x2="1200" y2="62" stroke="#E0DFD8"/>
+<g transform="translate(64 175.69795918367348) scale(0.06939) translate(-41 0)"><path class="wordin" fill="#121310" d="M383 16Q280 16 202.5 -31Q125 -78 83 -162Q41 -246 41 -354Q41 -461 81 -545.5Q121 -630 198 -678Q275 -726 383 -726Q492 -726 569 -678Q646 -630 686 -545.5Q726 -461 726 -354Q726 -256 692.5 -180.5Q659 -105 597 -55L691 62H565L510 -7Q464 16 383 16ZM428 -119 330 -240H456L508 -171Q569 -230 569 -354Q569 -459 522 -528.5Q475 -598 383 -598Q291 -598 244 -528.5Q197 -459 197 -354Q197 -250 244.5 -181Q292 -112 383 -112Q411 -112 428 -119ZM805 -256V-711H957V-256Q957 -187 993.5 -149.5Q1030 -112 1098 -112Q1165 -112 1201.5 -149.5Q1238 -187 1238 -256V-711H1390V-256Q1390 -174 1354.5 -112.5Q1319 -51 1253 -17.5Q1187 16 1098 16Q1009 16 942.5 -17.5Q876 -51 840.5 -112.5Q805 -174 805 -256ZM1700 -710H1880L2136 0H1978L1926 -151H1653L1601 0H1444ZM1884 -276 1790 -550 1696 -276ZM2214 -710H2382L2664 -220V-710H2816V0H2646L2366 -473V0H2214ZM3110 -582H2897V-710H3475V-582H3263V0H3110ZM4362.2 -710H4607.2Q4779.2 -710 4872.7 -617.5Q4966.2 -525 4966.2 -354Q4966.2 -184 4874.7 -92Q4783.2 0 4613.2 0H4362.2ZM4809.2 -355Q4809.2 -470 4759.7 -526Q4710.2 -582 4607.2 -582H4514.2V-128H4607.2Q4710.2 -128 4759.7 -184Q4809.2 -240 4809.2 -355ZM5039.2 -710H5191.2V0H5039.2ZM5039.2 -766L5191.2 -766L5191.2 -918L5039.2 -918ZM5294.2 -253 5447.2 -260Q5448.2 -186 5475.7 -149Q5503.2 -112 5554.2 -112Q5605.2 -112 5633.2 -148Q5661.2 -184 5661.2 -255V-710H5813.2V-255Q5813.2 -173 5780.7 -112Q5748.2 -51 5689.7 -17.5Q5631.2 16 5554.2 16Q5473.2 16 5415.2 -18.5Q5357.2 -53 5326.2 -113.5Q5295.2 -174 5294.2 -253ZM5926.2 -710H6078.2V0H5926.2ZM5926.2 -766L6078.2 -766L6078.2 -918L5926.2 -918ZM6372.2 -582H6159.2V-710H6737.2V-582H6525.2V0H6372.2ZM6927.2 -710H7107.2L7363.2 0H7205.2L7153.2 -151H6880.2L6828.2 0H6671.2ZM7111.2 -276 7017.2 -550 6923.2 -276ZM7424.2 -710H7576.2V-128H7903.2V0H7424.2Z"/><path class="pulse" fill="#EE4D27" d="M3665 0L3805 0L4172.2 -918L4032.2 -918Z" filter="url(#glow)"/><path class="slashin" fill="#EE4D27" d="M3665 0L3805 0L4172.2 -918L4032.2 -918Z"/></g>
+<g font-size="20">
+<g opacity="0"><text x="64" y="268" textLength="12" lengthAdjust="spacingAndGlyphs" fill="#EE4D27" font-size="20" >$</text><set attributeName="opacity" to="1" begin="0.70s" fill="freeze"/></g>
+<clipPath id="c97660384"><rect x="88" y="248" width="0" height="30.0"><animate attributeName="width" values="0;12;24;36;48;60;72" calcMode="discrete" begin="1.00s" dur="0.43s" fill="freeze"/></rect></clipPath><text x="88" y="268" textLength="72" lengthAdjust="spacingAndGlyphs" clip-path="url(#c97660384)" fill="#121310">whoami</text>
+<g opacity="0"><text x="64" y="304" textLength="492" lengthAdjust="spacingAndGlyphs" fill="#6B6A63" font-size="20" >deniz canmaya · developer @ quant dijital</text><set attributeName="opacity" to="1" begin="1.68s" fill="freeze"/></g>
+<g opacity="0"><text x="64" y="340" textLength="12" lengthAdjust="spacingAndGlyphs" fill="#EE4D27" font-size="20" >$</text><set attributeName="opacity" to="1" begin="2.08s" fill="freeze"/></g>
+<clipPath id="c67096516"><rect x="88" y="320" width="0" height="30.0"><animate attributeName="width" values="0;12;24;36;48;60;72;84;96;108;120;132;144;156;168;180;192;204;216;228;240;252;264;276;288;300" calcMode="discrete" begin="2.28s" dur="1.56s" fill="freeze"/></rect></clipPath><text x="88" y="340" textLength="300" lengthAdjust="spacingAndGlyphs" clip-path="url(#c67096516)" fill="#121310">quant --measure ./her-şey</text>
+<g opacity="0"><text x="64" y="376" textLength="12" lengthAdjust="spacingAndGlyphs" fill="#EE4D27" font-size="20" >✓</text><text x="88" y="376" textLength="396" lengthAdjust="spacingAndGlyphs" fill="#121310" font-size="20" >ölçülebilir sonuç üreten yazılım.</text><set attributeName="opacity" to="1" begin="4.19s" fill="freeze"/></g>
+<g opacity="0"><text x="64" y="412" textLength="12" lengthAdjust="spacingAndGlyphs" fill="#EE4D27" font-size="20" >$</text><rect class="blink" x="88" y="395" width="12" height="22" fill="#121310"/><set attributeName="opacity" to="1" begin="4.69s" fill="freeze"/></g>
+</g>
+<rect x="776" y="104" width="360" height="148" rx="10" fill="#ECEBE5" stroke="#E0DFD8"/>
+<text x="796" y="134" textLength="62.4" lengthAdjust="spacingAndGlyphs" fill="#6B6A63" font-size="13" >pipeline</text>
+<g class="fade"><circle class="live" cx="1064" cy="129" r="4" fill="#EE4D27"/></g>
+<text x="1074" y="134" textLength="31.2" lengthAdjust="spacingAndGlyphs" fill="#6B6A63" font-size="13" >main</text>
+<text x="796" y="166" textLength="45" lengthAdjust="spacingAndGlyphs" fill="#121310" font-size="15" >build</text>
+<rect x="868" y="157" width="196" height="6" fill="#DAD9D2"/>
+<rect x="868" y="157" width="0" height="6" fill="#121310"><animate attributeName="width" from="0" to="196" begin="1.2s" dur=".8s" fill="freeze" calcMode="spline" keySplines=".4 0 .2 1"/></rect>
+<g opacity="0"><g><text x="1102" y="166" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#EE4D27" font-size="15" >✓</text></g><set attributeName="opacity" to="1" begin="2.00s" fill="freeze"/></g>
+<text x="796" y="196" textLength="36" lengthAdjust="spacingAndGlyphs" fill="#121310" font-size="15" >test</text>
+<rect x="868" y="187" width="196" height="6" fill="#DAD9D2"/>
+<rect x="868" y="187" width="0" height="6" fill="#121310"><animate attributeName="width" from="0" to="196" begin="2.0s" dur=".8s" fill="freeze" calcMode="spline" keySplines=".4 0 .2 1"/></rect>
+<g opacity="0"><g><text x="1102" y="196" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#EE4D27" font-size="15" >✓</text></g><set attributeName="opacity" to="1" begin="2.80s" fill="freeze"/></g>
+<text x="796" y="226" textLength="36" lengthAdjust="spacingAndGlyphs" fill="#121310" font-size="15" >ship</text>
+<rect x="868" y="217" width="196" height="6" fill="#DAD9D2"/>
+<rect x="868" y="217" width="0" height="6" fill="#EE4D27"><animate attributeName="width" from="0" to="141" begin="2.8s" dur=".8s" fill="freeze" calcMode="spline" keySplines=".4 0 .2 1"/></rect>
+<g opacity="0"><g class="live"><text x="1102" y="226" textLength="9" lengthAdjust="spacingAndGlyphs" fill="#EE4D27" font-size="15" >●</text></g><set attributeName="opacity" to="1" begin="3.60s" fill="freeze"/></g>
+<rect x="776" y="282" width="360" height="166" rx="10" fill="#ECEBE5" stroke="#E0DFD8"/>
+<text x="796" y="310" textLength="46.8" lengthAdjust="spacingAndGlyphs" fill="#6B6A63" font-size="13" >signal</text>
+<g class="fade"><text x="1061.4" y="310" textLength="70.2" lengthAdjust="spacingAndGlyphs" fill="#EE4D27" font-size="13" >▲ ship it</text></g>
+<line x1="796" y1="328.0" x2="1116" y2="328.0" stroke="#E0DFD8" stroke-dasharray="2 4"/>
+<line x1="796" y1="361.3" x2="1116" y2="361.3" stroke="#E0DFD8" stroke-dasharray="2 4"/>
+<line x1="796" y1="394.7" x2="1116" y2="394.7" stroke="#E0DFD8" stroke-dasharray="2 4"/>
+<line x1="796" y1="428.0" x2="1116" y2="428.0" stroke="#E0DFD8" stroke-dasharray="2 4"/>
+<path class="fade" d="M796.0 418.0 L822.7 410.0 L849.3 414.0 L876.0 398.0 L902.7 402.0 L929.3 386.0 L956.0 390.0 L982.7 373.0 L1009.3 378.0 L1036.0 360.0 L1062.7 364.0 L1089.3 346.0 L1116.0 333.0 L1116 428 L796 428 Z" fill="url(#area)"/>
+<path class="dash" d="M796.0 418.0 L822.7 410.0 L849.3 414.0 L876.0 398.0 L902.7 402.0 L929.3 386.0 L956.0 390.0 L982.7 373.0 L1009.3 378.0 L1036.0 360.0 L1062.7 364.0 L1089.3 346.0 L1116.0 333.0" fill="none" stroke="#EE4D27" stroke-width="2.5" stroke-linejoin="round"/>
+<g class="fade"><circle cx="1116.0" cy="333.0" r="10" fill="#EE4D27" opacity=".2" class="live"/><rect x="1112.0" y="329.0" width="8" height="8" fill="#EE4D27"/></g>
+</svg>
